@@ -1,6 +1,6 @@
-# Starcode Network Scanner
+# Star Network Scanner
 
-**Starcode Network Scanner** is a simple yet powerful network scanning tool that identifies devices connected to your local network using ARP requests. This tool is developed in Python and utilizes the Scapy library for packet manipulation and the `manuf` library for MAC address lookups.
+**Star Network Scanner** is a simple yet powerful network scanning tool that identifies devices connected to your local network using ARP requests. This tool is developed in Python and utilizes the Scapy library for packet manipulation and the `manuf` library for MAC address lookups.
 
 ## Features
 
@@ -25,7 +25,7 @@
 ### Clone the repository
 
 ```bash
-git clone https://github.com/starcode-id/starprobe.git
+git clone https://github.com/icdev-byte/starprobe.git
 cd starprobe
 pip install -r requirements.txt
 sudo python3 main.py
